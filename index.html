@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerador de Senhas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Gerador de Senhas</h1>
+    <p class="subtitulo">Crie senhas fortes e copie com um clique.</p>
+
+    <div class="caixa-senha">
+      <input type="text" id="senha-saida" readonly placeholder="Sua senha aparecerá aqui" />
+      <button type="button" id="btn-copiar">Copiar</button>
+    </div>
+    <p id="feedback-copia" class="feedback" aria-live="polite"></p>
+
+    <div class="controle">
+      <label for="tamanho">Tamanho: <strong id="tamanho-valor">14</strong></label>
+      <input type="range" id="tamanho" min="6" max="32" value="14" />
+    </div>
+
+    <fieldset class="opcoes">
+      <legend>Incluir na senha</legend>
+      <label><input type="checkbox" id="maiusculas" checked /> Letras maiúsculas (A-Z)</label>
+      <label><input type="checkbox" id="minusculas" checked /> Letras minúsculas (a-z)</label>
+      <label><input type="checkbox" id="numeros" checked /> Números (0-9)</label>
+      <label><input type="checkbox" id="simbolos" checked /> Símbolos (!@#...)</label>
+    </fieldset>
+
+    <button type="button" id="btn-gerar" class="btn-principal">Gerar senha</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
